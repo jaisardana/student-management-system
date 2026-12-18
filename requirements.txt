@@ -1,0 +1,2 @@
+# Koi external library nahi chahiye.
+# sqlite3 aur csv Python ke saath hi aate hain.
